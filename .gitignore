@@ -92,3 +92,8 @@ node_modules/
 # Potentially confidential documents
 /uploads/Rajeev_Ranjan.pdf
 /uploads/support/
+
+# Allow database folder
+!/DB/
+!/DB/**/
+!/DB/**/*.sql
