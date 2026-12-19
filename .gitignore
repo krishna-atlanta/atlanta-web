@@ -1,0 +1,94 @@
+.DS_Store
+
+application/cache/*
+!application/cache/index.html
+
+application/logs/*
+!application/logs/index.html
+
+!application/*/.htaccess
+
+composer.lock
+
+user_guide_src/build/*
+user_guide_src/cilexer/build/*
+user_guide_src/cilexer/dist/*
+user_guide_src/cilexer/pycilexer.egg-info/*
+/vendor/
+
+# IDE Files
+#-------------------------
+/nbproject/
+.idea/*
+
+## Sublime Text cache files
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+/tests/tests/
+/tests/results/
+
+# Database backups
+*.sql
+/DB/
+
+# Backup files and folders
+*.zip
+*.rar
+*.7z
+/folder_back/
+
+# Browser profiles
+.codex-chrome-profile*
+
+# Version control
+.svn/
+
+# Internal development reports
+/DEF-*.md
+/def-*.md
+/category-cache-verification*.md
+/website_security_audit*.md
+
+# Credentials and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/application/config/database.php
+
+# Temporary files
+*.log
+*.tmp
+/application/logs/*
+/application/cache/*
+/captcha-image/
+/captcha-images/
+
+# Dependencies
+node_modules/
+
+# Nested Git repository
+/ATLANTA/
+
+# Photoshop source files
+*.psd
+
+# Login session data
+/application/sessions/
+
+# Confidential configuration
+/application/config/email.php
+/application/config/config.php
+
+# Old source code backups
+* - Copy*.php
+/application/controllers/older-auth.php
+/application/models/Fetch_datas-live version.php
+
+# Potentially confidential documents
+/uploads/Rajeev_Ranjan.pdf
+/uploads/support/
